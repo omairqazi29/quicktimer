@@ -2,6 +2,8 @@
 
 A minimalist countdown timer app with preset durations and custom time settings. Features clean UI, browser notifications, and audio alerts.
 
+🔗 **[Live Demo](https://omairqazi29.github.io/quicktimer/)**
+
 ## Features
 
 - **Quick Presets**: 1, 5, 10, and 25-minute timers
@@ -13,7 +15,7 @@ A minimalist countdown timer app with preset durations and custom time settings.
 
 ## Usage
 
-Simply open `index.html` in your browser or visit the live demo.
+Simply open `index.html` in your browser or visit the [live demo](https://omairqazi29.github.io/quicktimer/).
 
 ## Perfect For
 
